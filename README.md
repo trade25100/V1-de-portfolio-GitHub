@@ -30,7 +30,7 @@ Cette V1 servira de base pour une **V2 plus ambitieuse** avec davantage de fonct
 
 ## Outils nécessaires
 
-* Git
+* Git (Vérifier si Git est déjà installé git --version )
 * JDK 17 ou 21
 * IntelliJ IDEA ou VS Code
 * Maven
